@@ -1,0 +1,1184 @@
+{
+  "schema": 1,
+  "id": "app-review-demo",
+  "name": "App Review Demo School",
+  "version": "1.0.0",
+  "stories": [
+    {
+      "id": "sample-family",
+      "order": 1,
+      "title": "我的家",
+      "titleEn": "My Family",
+      "level": "hsk1",
+      "tags": [
+        "family",
+        "jobs"
+      ],
+      "description": "Four people, three jobs and one big, pretty home in Beijing.",
+      "sentences": [
+        {
+          "zh": "我家有四个人。",
+          "pinyin": "Wǒ jiā yǒu sì ge rén.",
+          "en": "There are four people in my family."
+        },
+        {
+          "zh": "爸爸、妈妈、哥哥和我。",
+          "pinyin": "Bàba, māma, gēge hé wǒ.",
+          "en": "Dad, Mom, my older brother and me."
+        },
+        {
+          "zh": "爸爸是医生。",
+          "pinyin": "Bàba shì yīshēng.",
+          "en": "Dad is a doctor."
+        },
+        {
+          "zh": "妈妈是老师。",
+          "pinyin": "Māma shì lǎoshī.",
+          "en": "Mom is a teacher."
+        },
+        {
+          "zh": "哥哥是大学生。",
+          "pinyin": "Gēge shì dàxuéshēng.",
+          "en": "My older brother is a university student."
+        },
+        {
+          "zh": "我们住在北京。",
+          "pinyin": "Wǒmen zhù zài Běijīng.",
+          "en": "We live in Beijing."
+        },
+        {
+          "zh": "我家很大，也很漂亮。",
+          "pinyin": "Wǒ jiā hěn dà, yě hěn piàoliang.",
+          "en": "My home is big, and it is pretty too."
+        },
+        {
+          "zh": "我爱我的家。",
+          "pinyin": "Wǒ ài wǒ de jiā.",
+          "en": "I love my family."
+        }
+      ],
+      "vocab": [
+        {
+          "word": "家",
+          "pinyin": "jiā",
+          "gloss": "home; family"
+        },
+        {
+          "word": "爸爸",
+          "pinyin": "bàba",
+          "gloss": "dad"
+        },
+        {
+          "word": "妈妈",
+          "pinyin": "māma",
+          "gloss": "mom"
+        },
+        {
+          "word": "哥哥",
+          "pinyin": "gēge",
+          "gloss": "older brother"
+        },
+        {
+          "word": "医生",
+          "pinyin": "yīshēng",
+          "gloss": "doctor"
+        },
+        {
+          "word": "老师",
+          "pinyin": "lǎoshī",
+          "gloss": "teacher"
+        },
+        {
+          "word": "住",
+          "pinyin": "zhù",
+          "gloss": "to live (somewhere)"
+        },
+        {
+          "word": "漂亮",
+          "pinyin": "piàoliang",
+          "gloss": "pretty"
+        },
+        {
+          "word": "爱",
+          "pinyin": "ài",
+          "gloss": "to love"
+        }
+      ],
+      "questions": [
+        {
+          "t": "choice",
+          "prompt": "我家有几个人？",
+          "promptEn": "How many people are in my family?",
+          "options": [
+            "三个人",
+            "四个人",
+            "五个人"
+          ],
+          "answer": 1,
+          "why": "我家有四个人。",
+          "answerPinyin": "sì ge rén",
+          "whyPinyin": "wǒ jiā yǒu sì ge rén.",
+          "whyEn": "There are four people in my family."
+        },
+        {
+          "t": "choice",
+          "prompt": "爸爸是做什么的？",
+          "promptEn": "What does Dad do?",
+          "options": [
+            "医生",
+            "老师",
+            "大学生"
+          ],
+          "answer": 0,
+          "why": "爸爸是医生。",
+          "answerPinyin": "yīshēng",
+          "whyPinyin": "bàba shì yīshēng.",
+          "whyEn": "Dad is a doctor."
+        },
+        {
+          "t": "cloze",
+          "sentence": "我们住在北京。",
+          "answer": "北京",
+          "distractors": [
+            "上海",
+            "学校",
+            "商店"
+          ],
+          "translation": "We live in Beijing.",
+          "answerPinyin": "Běijīng"
+        },
+        {
+          "t": "cloze",
+          "sentence": "妈妈是老师。",
+          "answer": "老师",
+          "distractors": [
+            "医生",
+            "学生"
+          ],
+          "translation": "Mom is a teacher.",
+          "answerPinyin": "lǎoshī",
+          "answerEn": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "sample-friend",
+      "order": 2,
+      "title": "我和我的朋友",
+      "titleEn": "My Friend and I",
+      "level": "hsk1",
+      "tags": [
+        "story",
+        "school"
+      ],
+      "description": "Xiaoming introduces himself, his friend David and their Chinese teacher.",
+      "sentences": [
+        {
+          "zh": "我叫小明，今年十八岁。",
+          "pinyin": "Wǒ jiào Xiǎomíng, jīnnián shíbā suì.",
+          "en": "My name is Xiaoming. I am eighteen years old."
+        },
+        {
+          "zh": "我是学生。",
+          "pinyin": "Wǒ shì xuésheng.",
+          "en": "I am a student."
+        },
+        {
+          "zh": "我有一个好朋友，他叫大卫。",
+          "pinyin": "Wǒ yǒu yí ge hǎo péngyou, tā jiào Dàwèi.",
+          "en": "I have a good friend. His name is David."
+        },
+        {
+          "zh": "他也是学生。",
+          "pinyin": "Tā yě shì xuésheng.",
+          "en": "He is a student too."
+        },
+        {
+          "zh": "我们在一个学校学习汉语。",
+          "pinyin": "Wǒmen zài yí ge xuéxiào xuéxí Hànyǔ.",
+          "en": "We study Chinese at the same school."
+        },
+        {
+          "zh": "每天早上七点，我起床。",
+          "pinyin": "Měitiān zǎoshang qī diǎn, wǒ qǐchuáng.",
+          "en": "Every morning at seven o'clock, I get up."
+        },
+        {
+          "zh": "我吃米饭，喝水。",
+          "pinyin": "Wǒ chī mǐfàn, hē shuǐ.",
+          "en": "I eat rice and drink water."
+        },
+        {
+          "zh": "八点，我和大卫去学校。",
+          "pinyin": "Bā diǎn, wǒ hé Dàwèi qù xuéxiào.",
+          "en": "At eight, David and I go to school."
+        },
+        {
+          "zh": "老师叫王老师。",
+          "pinyin": "Lǎoshī jiào Wáng lǎoshī.",
+          "en": "The teacher is called Teacher Wang."
+        },
+        {
+          "zh": "她是中国人。",
+          "pinyin": "Tā shì Zhōngguó rén.",
+          "en": "She is Chinese."
+        },
+        {
+          "zh": "她很好。",
+          "pinyin": "Tā hěn hǎo.",
+          "en": "She is very nice."
+        },
+        {
+          "zh": "王老师教我们汉语。",
+          "pinyin": "Wáng lǎoshī jiāo wǒmen Hànyǔ.",
+          "en": "Teacher Wang teaches us Chinese."
+        },
+        {
+          "zh": "我们学习说汉语，也学习写汉字。",
+          "pinyin": "Wǒmen xuéxí shuō Hànyǔ, yě xuéxí xiě Hànzì.",
+          "en": "We learn to speak Chinese, and we learn to write characters too."
+        },
+        {
+          "zh": "中午，我和大卫吃米饭。",
+          "pinyin": "Zhōngwǔ, wǒ hé Dàwèi chī mǐfàn.",
+          "en": "At noon, David and I eat rice."
+        },
+        {
+          "zh": "大卫喜欢吃中国菜。",
+          "pinyin": "Dàwèi xǐhuan chī Zhōngguó cài.",
+          "en": "David likes to eat Chinese food."
+        },
+        {
+          "zh": "他说：“中国菜很好吃！”",
+          "pinyin": "Tā shuō: “Zhōngguó cài hěn hǎochī!”",
+          "en": "He says, \"Chinese food is delicious!\""
+        },
+        {
+          "zh": "下午五点，我们回家。",
+          "pinyin": "Xiàwǔ wǔ diǎn, wǒmen huí jiā.",
+          "en": "At five in the afternoon, we go home."
+        },
+        {
+          "zh": "大卫对我说：“明天见！”",
+          "pinyin": "Dàwèi duì wǒ shuō: “Míngtiān jiàn!”",
+          "en": "David says to me, \"See you tomorrow!\""
+        },
+        {
+          "zh": "我说：“明天见！”",
+          "pinyin": "Wǒ shuō: “Míngtiān jiàn!”",
+          "en": "I say, \"See you tomorrow!\""
+        },
+        {
+          "zh": "今天我很高兴。",
+          "pinyin": "Jīntiān wǒ hěn gāoxìng.",
+          "en": "I am very happy today."
+        }
+      ],
+      "vocab": [
+        {
+          "word": "学生",
+          "pinyin": "xuésheng",
+          "gloss": "student"
+        },
+        {
+          "word": "朋友",
+          "pinyin": "péngyou",
+          "gloss": "friend"
+        },
+        {
+          "word": "学校",
+          "pinyin": "xuéxiào",
+          "gloss": "school"
+        },
+        {
+          "word": "学习",
+          "pinyin": "xuéxí",
+          "gloss": "to study"
+        },
+        {
+          "word": "汉语",
+          "pinyin": "Hànyǔ",
+          "gloss": "Chinese (language)"
+        },
+        {
+          "word": "老师",
+          "pinyin": "lǎoshī",
+          "gloss": "teacher"
+        },
+        {
+          "word": "起床",
+          "pinyin": "qǐchuáng",
+          "gloss": "to get up"
+        },
+        {
+          "word": "米饭",
+          "pinyin": "mǐfàn",
+          "gloss": "cooked rice"
+        },
+        {
+          "word": "喜欢",
+          "pinyin": "xǐhuan",
+          "gloss": "to like"
+        },
+        {
+          "word": "中国菜",
+          "pinyin": "Zhōngguó cài",
+          "gloss": "Chinese food"
+        },
+        {
+          "word": "好吃",
+          "pinyin": "hǎochī",
+          "gloss": "delicious"
+        },
+        {
+          "word": "高兴",
+          "pinyin": "gāoxìng",
+          "gloss": "happy"
+        },
+        {
+          "word": "回家",
+          "pinyin": "huí jiā",
+          "gloss": "to go home"
+        },
+        {
+          "word": "明天",
+          "pinyin": "míngtiān",
+          "gloss": "tomorrow"
+        }
+      ],
+      "questions": [
+        {
+          "t": "choice",
+          "prompt": "小明是学生吗？",
+          "promptEn": "Is Xiaoming a student?",
+          "options": [
+            "是",
+            "不是"
+          ],
+          "answer": 0,
+          "why": "我是学生。 — \"I am a student.\"",
+          "answerPinyin": "shì",
+          "whyPinyin": "wǒ shì xuésheng。 — \"I am a student.\""
+        },
+        {
+          "t": "choice",
+          "prompt": "大卫喜欢吃什么？",
+          "promptEn": "What does David like to eat?",
+          "options": [
+            "苹果",
+            "中国菜",
+            "米饭"
+          ],
+          "answer": 1,
+          "why": "大卫喜欢吃中国菜。",
+          "answerPinyin": "Zhōngguó cài",
+          "whyPinyin": "Dàwèi xǐhuan chī Zhōngguó cài.",
+          "whyEn": "David likes to eat Chinese food."
+        },
+        {
+          "t": "choice",
+          "prompt": "王老师是哪国人？",
+          "promptEn": "What nationality is Teacher Wang?",
+          "options": [
+            "美国人",
+            "日本人",
+            "中国人"
+          ],
+          "answer": 2,
+          "why": "她是中国人。",
+          "answerPinyin": "Zhōngguó rén",
+          "whyPinyin": "tā shì Zhōngguó rén.",
+          "whyEn": "She is Chinese."
+        },
+        {
+          "t": "cloze",
+          "sentence": "每天早上七点，我起床。",
+          "answer": "起床",
+          "distractors": [
+            "吃饭",
+            "回家",
+            "学习"
+          ],
+          "translation": "Every morning at seven o'clock, I get up.",
+          "answerPinyin": "qǐchuáng",
+          "answerEn": "to get up"
+        },
+        {
+          "t": "cloze",
+          "sentence": "王老师教我们汉语。",
+          "answer": "汉语",
+          "distractors": [
+            "英语",
+            "数学"
+          ],
+          "translation": "Teacher Wang teaches us Chinese.",
+          "answerPinyin": "Hànyǔ",
+          "answerEn": "Chinese (language)"
+        },
+        {
+          "t": "cloze",
+          "sentence": "下午五点，我们回家。",
+          "answer": "回家",
+          "distractors": [
+            "起床",
+            "学习",
+            "吃饭"
+          ],
+          "translation": "At five in the afternoon, we go home.",
+          "answerPinyin": "huí jiā",
+          "answerEn": "to go home"
+        },
+        {
+          "t": "cloze",
+          "sentence": "大卫对我说：“明天见！”",
+          "answer": "明天",
+          "translation": "David says to me, \"See you tomorrow!\" — type the missing word.",
+          "answerPinyin": "míngtiān",
+          "answerEn": "tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "sample-shop",
+      "order": 3,
+      "title": "在商店",
+      "titleEn": "At the Shop",
+      "level": "hsk1",
+      "tags": [
+        "shopping",
+        "dialogue",
+        "numbers"
+      ],
+      "description": "Buying apples: asking the price, counting jin and paying in kuài.",
+      "sentences": [
+        {
+          "zh": "今天我去商店。",
+          "pinyin": "Jīntiān wǒ qù shāngdiàn.",
+          "en": "Today I go to the shop."
+        },
+        {
+          "zh": "我想买苹果。",
+          "pinyin": "Wǒ xiǎng mǎi píngguǒ.",
+          "en": "I want to buy apples."
+        },
+        {
+          "zh": "我问：“苹果多少钱？”",
+          "pinyin": "Wǒ wèn: “Píngguǒ duōshao qián?”",
+          "en": "I ask, \"How much are the apples?\""
+        },
+        {
+          "zh": "商店里的人说：“五块钱一斤。”",
+          "pinyin": "Shāngdiàn lǐ de rén shuō: “Wǔ kuài qián yì jīn.”",
+          "en": "The person in the shop says, \"Five yuan a jin.\""
+        },
+        {
+          "zh": "我买两斤。",
+          "pinyin": "Wǒ mǎi liǎng jīn.",
+          "en": "I buy two jin."
+        },
+        {
+          "zh": "一共十块钱。",
+          "pinyin": "Yígòng shí kuài qián.",
+          "en": "That is ten yuan altogether."
+        },
+        {
+          "zh": "苹果很好吃。",
+          "pinyin": "Píngguǒ hěn hǎochī.",
+          "en": "The apples are delicious."
+        },
+        {
+          "zh": "我很高兴。",
+          "pinyin": "Wǒ hěn gāoxìng.",
+          "en": "I am very happy."
+        },
+        {
+          "zh": "再见！",
+          "pinyin": "Zàijiàn!",
+          "en": "Goodbye!"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "商店",
+          "pinyin": "shāngdiàn",
+          "gloss": "shop"
+        },
+        {
+          "word": "买",
+          "pinyin": "mǎi",
+          "gloss": "to buy"
+        },
+        {
+          "word": "苹果",
+          "pinyin": "píngguǒ",
+          "gloss": "apple"
+        },
+        {
+          "word": "多少",
+          "pinyin": "duōshao",
+          "gloss": "how much; how many"
+        },
+        {
+          "word": "钱",
+          "pinyin": "qián",
+          "gloss": "money"
+        },
+        {
+          "word": "块",
+          "pinyin": "kuài",
+          "gloss": "yuan (spoken measure word)"
+        },
+        {
+          "word": "斤",
+          "pinyin": "jīn",
+          "gloss": "jin (500 grams)"
+        },
+        {
+          "word": "好吃",
+          "pinyin": "hǎochī",
+          "gloss": "delicious"
+        },
+        {
+          "word": "高兴",
+          "pinyin": "gāoxìng",
+          "gloss": "happy"
+        }
+      ],
+      "questions": [
+        {
+          "t": "choice",
+          "prompt": "我想买什么？",
+          "promptEn": "What do I want to buy?",
+          "options": [
+            "苹果",
+            "米饭",
+            "水"
+          ],
+          "answer": 0,
+          "why": "我想买苹果。",
+          "answerPinyin": "píngguǒ",
+          "whyPinyin": "wǒ xiǎng mǎi píngguǒ.",
+          "whyEn": "I want to buy apples."
+        },
+        {
+          "t": "choice",
+          "prompt": "我买几斤？",
+          "promptEn": "How many jin do I buy?",
+          "options": [
+            "一斤",
+            "两斤",
+            "三斤"
+          ],
+          "answer": 1,
+          "why": "我买两斤。",
+          "answerPinyin": "liǎng jīn",
+          "whyPinyin": "wǒ mǎi liǎng jīn.",
+          "whyEn": "I buy two jin."
+        },
+        {
+          "t": "cloze",
+          "sentence": "苹果多少钱？",
+          "answer": "多少",
+          "distractors": [
+            "什么",
+            "哪",
+            "怎么"
+          ],
+          "translation": "How much are the apples?",
+          "answerPinyin": "duōshao",
+          "answerEn": "how much; how many"
+        },
+        {
+          "t": "cloze",
+          "sentence": "五块钱一斤。",
+          "answer": "块",
+          "distractors": [
+            "个",
+            "本",
+            "只"
+          ],
+          "translation": "Five yuan a jin. — 块 is the measure word for money.",
+          "answerPinyin": "kuài",
+          "answerEn": "yuan (spoken measure word)"
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "demo-greetings",
+      "order": 1,
+      "title": "Demo: Greetings",
+      "title_zh": "问候",
+      "title_pinyin": "Wènhòu",
+      "subtitle": "A short sample unit from a demo school server",
+      "level": "hsk1",
+      "tags": [
+        "demo",
+        "HSK 1"
+      ],
+      "intro": {
+        "summary": "A two-lesson sample unit that shows how lessons from a school's server appear in the app.",
+        "time": "About 5 minutes",
+        "goals": [
+          "Say hello and goodbye",
+          "Thank someone and reply"
+        ],
+        "points": [
+          {
+            "title": "你好",
+            "body": "你好 (nǐ hǎo) is the all-purpose hello.",
+            "example": {
+              "zh": "你好！",
+              "pinyin": "nǐ hǎo",
+              "en": "Hello!"
+            }
+          }
+        ],
+        "words": [
+          {
+            "word": "你好",
+            "pinyin": "nǐ hǎo",
+            "gloss": "hello"
+          },
+          {
+            "word": "再见",
+            "pinyin": "zài jiàn",
+            "gloss": "goodbye"
+          },
+          {
+            "word": "谢谢",
+            "pinyin": "xiè xie",
+            "gloss": "thank you"
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "hello",
+          "title": "Hello and goodbye",
+          "subtitle": "Two greetings",
+          "icon": "👋",
+          "steps": [
+            {
+              "t": "learn",
+              "title": "Hello",
+              "body": "你好 is how you greet anyone, at any time of day. 再见 means goodbye.",
+              "examples": [
+                {
+                  "zh": "你好！",
+                  "pinyin": "nǐ hǎo",
+                  "en": "Hello!"
+                },
+                {
+                  "zh": "再见！",
+                  "pinyin": "zài jiàn",
+                  "en": "Goodbye!"
+                }
+              ],
+              "words": [
+                {
+                  "word": "你好",
+                  "pinyin": "nǐ hǎo",
+                  "gloss": "hello"
+                },
+                {
+                  "word": "再见",
+                  "pinyin": "zài jiàn",
+                  "gloss": "goodbye"
+                }
+              ]
+            },
+            {
+              "t": "choice",
+              "prompt": "What does 你好 mean?",
+              "options": [
+                "Hello",
+                "Goodbye",
+                "Thank you",
+                "Sorry"
+              ],
+              "answer": 0,
+              "why": "你好 is “hello”."
+            },
+            {
+              "t": "choice",
+              "prompt": "What does 再见 mean?",
+              "options": [
+                "Hello",
+                "Goodbye",
+                "Please",
+                "Yes"
+              ],
+              "answer": 1,
+              "why": "再见 is “goodbye”."
+            },
+            {
+              "t": "fill",
+              "zh": "你好，老师！",
+              "answer": "你好",
+              "distractors": [
+                "再见",
+                "谢谢"
+              ],
+              "input": "choice",
+              "en": "Hello, teacher!"
+            },
+            {
+              "t": "build",
+              "en": "Goodbye, teacher!",
+              "answer": [
+                "再见",
+                "老师"
+              ],
+              "extra": [
+                "你好",
+                "学生"
+              ],
+              "punct": "！"
+            }
+          ]
+        },
+        {
+          "id": "thanks",
+          "title": "Thank you",
+          "subtitle": "Saying thanks and replying",
+          "icon": "🙏",
+          "steps": [
+            {
+              "t": "learn",
+              "title": "Thank you",
+              "body": "谢谢 means thank you. A common reply is 不客气, “you're welcome”.",
+              "examples": [
+                {
+                  "zh": "谢谢！",
+                  "pinyin": "xiè xie",
+                  "en": "Thank you!"
+                },
+                {
+                  "zh": "不客气。",
+                  "pinyin": "bú kè qi",
+                  "en": "You're welcome."
+                }
+              ],
+              "words": [
+                {
+                  "word": "谢谢",
+                  "pinyin": "xiè xie",
+                  "gloss": "thank you"
+                },
+                {
+                  "word": "不客气",
+                  "pinyin": "bú kè qi",
+                  "gloss": "you're welcome"
+                }
+              ]
+            },
+            {
+              "t": "choice",
+              "prompt": "How do you reply to 谢谢?",
+              "options": [
+                "不客气",
+                "再见",
+                "你好",
+                "老师"
+              ],
+              "answer": 0,
+              "why": "不客气 means “you're welcome”."
+            },
+            {
+              "t": "fill",
+              "zh": "谢谢你！",
+              "answer": "谢谢",
+              "distractors": [
+                "再见",
+                "你好"
+              ],
+              "input": "choice",
+              "en": "Thank you!"
+            },
+            {
+              "t": "build",
+              "en": "Thank you, teacher.",
+              "answer": [
+                "谢谢",
+                "老师"
+              ],
+              "extra": [
+                "再见",
+                "你好"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "immerse": [
+    {
+      "id": "demo-everyday-b-hello-and-goodbye",
+      "category": "everyday",
+      "title": "Hello and Goodbye",
+      "title_zh": "你好和再见",
+      "level": "beginner",
+      "summary": "Greet people at different times of day.",
+      "scene": "You meet a neighbour in the morning.",
+      "order": 930,
+      "speakers": [
+        {
+          "id": "nb",
+          "name": "Neighbour",
+          "zh": "邻居",
+          "avatar": "👋"
+        },
+        {
+          "id": "me",
+          "name": "You",
+          "zh": "你",
+          "avatar": "🧑",
+          "you": true
+        }
+      ],
+      "lines": [
+        {
+          "who": "nb",
+          "zh": "早上好！",
+          "tokens": [
+            "早上好"
+          ],
+          "pinyin": "zǎo shàng hǎo",
+          "en": "Good morning!",
+          "notes": [
+            "早上好 means 'good morning'."
+          ]
+        },
+        {
+          "who": "me",
+          "zh": "早上好，你好吗？",
+          "tokens": [
+            "早上好",
+            "你好吗"
+          ],
+          "pinyin": "zǎo shàng hǎo nǐ hǎo ma",
+          "en": "Good morning, how are you?",
+          "notes": [
+            "你好吗 means 'how are you'."
+          ]
+        },
+        {
+          "who": "nb",
+          "zh": "我很好，你呢？",
+          "tokens": [
+            "我",
+            "很",
+            "好",
+            "你",
+            "呢"
+          ],
+          "pinyin": "wǒ hěn hǎo nǐ ne",
+          "en": "I'm fine, and you?",
+          "notes": [
+            "呢 means 'and you?'."
+          ]
+        },
+        {
+          "who": "me",
+          "zh": "我也很好，谢谢。",
+          "tokens": [
+            "我",
+            "也",
+            "很",
+            "好",
+            "谢谢"
+          ],
+          "pinyin": "wǒ yě hěn hǎo xiè xiè",
+          "en": "I'm fine too, thanks.",
+          "notes": [
+            "谢谢 means 'thanks'."
+          ]
+        },
+        {
+          "who": "nb",
+          "zh": "你去哪里？",
+          "tokens": [
+            "你",
+            "去",
+            "哪里"
+          ],
+          "pinyin": "nǐ qù nǎ lǐ",
+          "en": "Where are you going?",
+          "notes": [
+            "哪里 means 'where'."
+          ]
+        },
+        {
+          "who": "me",
+          "zh": "我去上班。",
+          "tokens": [
+            "我",
+            "去",
+            "上班"
+          ],
+          "pinyin": "wǒ qù shàng bān",
+          "en": "I'm going to work.",
+          "notes": [
+            "上班 means 'go to work'."
+          ]
+        },
+        {
+          "who": "nb",
+          "zh": "好，再见！",
+          "tokens": [
+            "好",
+            "再见"
+          ],
+          "pinyin": "hǎo zài jiàn",
+          "en": "Okay, goodbye!",
+          "notes": [
+            "再见 means 'goodbye'."
+          ]
+        },
+        {
+          "who": "me",
+          "zh": "再见，明天见！",
+          "tokens": [
+            "再见",
+            "明天见"
+          ],
+          "pinyin": "zài jiàn míng tiān jiàn",
+          "en": "Bye, see you tomorrow!",
+          "notes": [
+            "明天见 means 'see you tomorrow'."
+          ]
+        }
+      ],
+      "keywords": [
+        {
+          "word": "你好",
+          "pinyin": "nǐ hǎo",
+          "gloss": "hello"
+        },
+        {
+          "word": "再见",
+          "pinyin": "zài jiàn",
+          "gloss": "goodbye"
+        },
+        {
+          "word": "谢谢",
+          "pinyin": "xiè xiè",
+          "gloss": "thanks"
+        },
+        {
+          "word": "早上好",
+          "pinyin": "zǎo shàng hǎo",
+          "gloss": "good morning"
+        }
+      ]
+    },
+    {
+      "id": "demo-misc-b-count-to-ten",
+      "category": "miscellaneous",
+      "title": "Counting to Ten",
+      "title_zh": "数到十",
+      "level": "beginner",
+      "summary": "Learn numbers one to ten and use them.",
+      "scene": "A teacher counts with a child.",
+      "order": 969,
+      "speakers": [
+        {
+          "id": "tc",
+          "name": "Teacher",
+          "zh": "老师",
+          "avatar": "🔢"
+        },
+        {
+          "id": "me",
+          "name": "You",
+          "zh": "你",
+          "avatar": "🧑",
+          "you": true
+        }
+      ],
+      "lines": [
+        {
+          "who": "tc",
+          "zh": "我们一起数数。",
+          "tokens": [
+            "我们",
+            "一起",
+            "数数"
+          ],
+          "pinyin": "wǒ men yì qǐ shǔ shù",
+          "en": "Let's count together.",
+          "notes": [
+            "数数 means 'to count'."
+          ]
+        },
+        {
+          "who": "me",
+          "zh": "一，二，三。",
+          "tokens": [
+            "一",
+            "二",
+            "三"
+          ],
+          "pinyin": "yī èr sān",
+          "en": "One, two, three.",
+          "notes": [
+            "一二三 means 'one two three'."
+          ]
+        },
+        {
+          "who": "tc",
+          "zh": "很好，再数。",
+          "tokens": [
+            "很",
+            "好",
+            "再",
+            "数"
+          ],
+          "pinyin": "hěn hǎo zài shǔ",
+          "en": "Good, keep counting.",
+          "notes": [
+            "再 means 'again'."
+          ]
+        },
+        {
+          "who": "me",
+          "zh": "四，五，六，七。",
+          "tokens": [
+            "四",
+            "五",
+            "六",
+            "七"
+          ],
+          "pinyin": "sì wǔ liù qī",
+          "en": "Four, five, six, seven.",
+          "notes": [
+            "四五六七 means 'four to seven'."
+          ]
+        },
+        {
+          "who": "tc",
+          "zh": "后面呢？",
+          "tokens": [
+            "后面",
+            "呢"
+          ],
+          "pinyin": "hòu miàn ne",
+          "en": "And after that?",
+          "notes": [
+            "后面 means 'after'."
+          ]
+        },
+        {
+          "who": "me",
+          "zh": "八，九，十。",
+          "tokens": [
+            "八",
+            "九",
+            "十"
+          ],
+          "pinyin": "bā jiǔ shí",
+          "en": "Eight, nine, ten.",
+          "notes": [
+            "八九十 means 'eight nine ten'."
+          ]
+        },
+        {
+          "who": "tc",
+          "zh": "你有几个苹果？",
+          "tokens": [
+            "你",
+            "有",
+            "几个",
+            "苹果"
+          ],
+          "pinyin": "nǐ yǒu jǐ gè píng guǒ",
+          "en": "How many apples do you have?",
+          "notes": [
+            "苹果 means 'apple'."
+          ]
+        },
+        {
+          "who": "me",
+          "zh": "我有十个苹果。",
+          "tokens": [
+            "我",
+            "有",
+            "十",
+            "个",
+            "苹果"
+          ],
+          "pinyin": "wǒ yǒu shí gè píng guǒ",
+          "en": "I have ten apples.",
+          "notes": [
+            "个 means 'measure word'."
+          ]
+        }
+      ],
+      "keywords": [
+        {
+          "word": "一",
+          "pinyin": "yī",
+          "gloss": "one"
+        },
+        {
+          "word": "五",
+          "pinyin": "wǔ",
+          "gloss": "five"
+        },
+        {
+          "word": "十",
+          "pinyin": "shí",
+          "gloss": "ten"
+        },
+        {
+          "word": "几个",
+          "pinyin": "jǐ gè",
+          "gloss": "how many"
+        }
+      ]
+    }
+  ],
+  "wordLists": [
+    {
+      "id": "demo-greetings-words",
+      "title": "Demo: Greetings",
+      "subtitle": "Words from the sample unit",
+      "level": "HSK 1",
+      "words": [
+        {
+          "hz": "你好",
+          "py": "nǐ hǎo",
+          "en": "hello"
+        },
+        {
+          "hz": "再见",
+          "py": "zài jiàn",
+          "en": "goodbye"
+        },
+        {
+          "hz": "谢谢",
+          "py": "xiè xie",
+          "en": "thank you"
+        },
+        {
+          "hz": "不客气",
+          "py": "bú kè qi",
+          "en": "you're welcome"
+        },
+        {
+          "hz": "老师",
+          "py": "lǎo shī",
+          "en": "teacher"
+        },
+        {
+          "hz": "学生",
+          "py": "xué sheng",
+          "en": "student"
+        }
+      ]
+    }
+  ]
+}
